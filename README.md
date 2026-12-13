@@ -1,6 +1,6 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+### DATE: 13-12-2026
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
@@ -47,8 +47,15 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+
+<img width="935" height="452" alt="image" src="https://github.com/user-attachments/assets/db49e91c-ec47-489f-a7d1-f2b6a4d13b15" />
+
+
+<img width="937" height="433" alt="image" src="https://github.com/user-attachments/assets/a98f5036-e051-4c68-afaa-bff7fc537e41" />
+
+
+### Name: THAMARAISELVI V
+### Register Number: 212225040467
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
